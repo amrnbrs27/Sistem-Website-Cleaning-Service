@@ -4,6 +4,18 @@
     <section id="home" class="relative overflow-hidden bg-gradient-to-br from-[#F4F8FF] via-[#F7FAFF] to-[#EBF3FF]">
       <PublicNavbar :brand="content.brand" :transparent="true" />
 
+      <!-- Mobile/Tablet Hero Background Image with readability overlay -->
+      <div class="pointer-events-none absolute inset-0 z-0 lg:hidden">
+        <img
+          :src="content.images?.heroImageUrl || '/images/hero-cleaner.jpg'"
+          alt="Tim profesional Clarity Services"
+          class="h-full w-full object-cover object-[75%_20%] opacity-90"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-[#F4F8FF]/75 via-white/60 to-[#EBF3FF]/80"
+        />
+      </div>
+
       <!-- Full-bleed right hero photo (extends behind navbar on desktop) -->
       <div class="pointer-events-none relative hidden lg:block">
         <div class="absolute right-0 top-0 h-[620px] w-[56%]">
@@ -72,7 +84,7 @@
           </div>
 
           <!-- Trusted avatars row -->
-          <div class="mt-9 flex items-center gap-3.5">
+          <div class="mt-8 flex items-center gap-3.5 sm:mt-9">
             <div class="flex -space-x-2.5">
               <div
                 v-for="(person, idx) in heroAvatars"
@@ -83,19 +95,10 @@
                 {{ person.initials }}
               </div>
             </div>
-            <p class="text-xs font-medium text-slate-600 sm:text-sm">
+            <p class="text-xs font-medium text-slate-700 sm:text-sm">
               {{ content.hero?.trustedText || 'Dipercaya oleh 10.000+ pelanggan setia' }}
             </p>
           </div>
-        </div>
-
-        <!-- Mobile/Tablet Hero Photo -->
-        <div class="mt-8 overflow-hidden rounded-3xl border-4 border-white shadow-soft sm:mt-10 lg:hidden">
-          <img
-            :src="content.images?.heroImageUrl || '/images/hero-cleaner.jpg'"
-            alt="Tim profesional Clarity Services membersihkan ruangan"
-            class="h-60 w-full object-cover object-top sm:h-80 md:h-96"
-          />
         </div>
       </div>
     </section>
