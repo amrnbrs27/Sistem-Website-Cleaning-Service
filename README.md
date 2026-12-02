@@ -1,4 +1,4 @@
-# Cleanora
+# CLEANORA
 
 Cleaning Service Management Platform
 
@@ -6,3 +6,19 @@ Cleaning Service Management Platform
 
 - admin: Dashboard Admin dan Backend
 - client: Website Pelanggan
+
+## Technology Stack
+
+### Frontend
+- Vue 3
+- Vite
+- Tailwind CSS
+- Pinia
+- Vue Router
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
